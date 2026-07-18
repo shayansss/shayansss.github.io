@@ -2,16 +2,26 @@
 permalink: /
 author_profile: true
 ---
+
 <div align="center">
 <h1 style="font-size: 2em;">Project Portfolio</h1>
+</div>
+
+
+<img width="1717" height="916" alt="ChatGPT Image Jul 18, 2026, 06_07_40 PM" src="https://github.com/user-attachments/assets/4b4be10e-5f97-4090-816e-2f1e4e94bf2d" />
+
+<div align="center">
+
 Here are the main projects I have implemented or am currently working on, excluding minor projects such as internship contributions.
 </div>
 
-## Extending WeStatiX Cloud Software: Developing Digital Twins for Intelligent Structural Health Monitoring
-  - **Duration**: +2 years.
-  - **Summary**: A large-scale project at [CAEmate](https://caemate.com){:target="_blank"} focused on applying artificial intelligence and data science to digital twins and operational modal analysis for monitoring civil engineering structures. The developed commercial code is being gradually integrated into [WeStatiX](https://westatix.com){:target="_blank"}. The main objective is to translate multivariate sensor data into interpretable vibration analysis using statistical methods. This is followed by the application of unsupervised learning for anomaly detection and clustering, as well as supervised learning to align the data-driven model with physics-based modeling. Machine learning–accelerated optimization is then used to create digital twins of large structures. The key advantage of this framework is its fully automated platform, which requires near-zero tuning and enables straightforward 24/7 monitoring.
-  - **Technologies**: Python (PyTorch, Sklearn, Matplotlib, NumPy, Pandas, SciPy, and Paraview scripts) and Git (on Linux Shell).
-  - **Fields**: Data science (machine learning, signal processing, and time-series stats), applied mathematics (numerical analysis and optimization), and engineering physics (operational modal analysis).
+
+## AI-Driven Digital Twins for Structural Health Monitoring with Statistical Modal Analysis and Scientific Machine Learning
+
+- **Duration**: 2+ years  
+- **Summary**: Developed proprietary software modules for digital twins and structural health monitoring at [CAEmate](https://caemate.com/), contributing to components integrated into [WeStatiX](https://westatix.com/). My work focused on helping large civil structures, such as bridges and viaducts, be monitored continuously by developing computation code in my data science team. I built tools that transform raw vibration and environmental measurements into clear engineering indicators that can show how a structure is behaving over time. This included automated vibration analysis, signal processing, grouping similar structural responses, detecting unusual behavior, checking data quality, and reducing the need for manual tuning. I also worked on machine-learning models that approximate expensive physics-based simulations, making it faster to estimate loads, material properties, and calibration parameters from measured data. These workflows connected sensor measurements with finite-element models, validation reports, and repeatable monitoring pipelines, making advanced structural analysis more practical for large infrastructure assets.
+- **Technologies**: Python, PyTorch, scikit-learn, XGBoost, NumPy, Pandas, SciPy, Matplotlib, Seaborn, DuckDB, Parquet/FastParquet, JSON/YAML, MariaDB (MySQL), Git, Linux shell.
+- **Fields**: structural health monitoring, digital twins, vibration analysis, machine learning, signal processing, time-series analysis, numerical optimization, civil engineering, engineering physics.
 
 ## PhD Dissertation: Hybrid Machine Learning and Numerical Analysis of Cartilage Biomechanics
   - **Duration**: 4 years and 6 months.
