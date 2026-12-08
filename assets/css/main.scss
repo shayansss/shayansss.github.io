@@ -39,3 +39,90 @@
 @import "vendor/font-awesome/brands";
 @import "vendor/magnific-popup/magnific-popup";
 @import "print";
+
+/* Homepage portfolio */
+#main.portfolio-page {
+  max-width: 1120px;
+  margin-top: 2rem;
+  padding-left: 1.25rem;
+  padding-right: 1.25rem;
+
+  .page__title {
+    font-size: 2rem;
+    line-height: 1.2;
+    margin-bottom: 0.8rem;
+    color: #242d35;
+    letter-spacing: -0.02em;
+  }
+
+  .page__content {
+    font-size: 17px;
+    line-height: 1.65;
+    color: #343e46;
+
+    p {
+      margin-bottom: 1em;
+    }
+
+    h2 {
+      font-size: 1.35em;
+      color: #242d35;
+      margin-top: 1.7em;
+      margin-bottom: 0.7em;
+      padding-bottom: 0.35em;
+      border-bottom: 1px solid #dce1e5;
+    }
+
+    ul {
+      padding-left: 1.25em;
+      margin-top: 0.4em;
+      margin-bottom: 1em;
+    }
+
+    li {
+      margin-bottom: 0.45em;
+    }
+
+    a {
+      color: #245c7c;
+      text-underline-offset: 0.15em;
+
+      &:hover {
+        color: #173c52;
+      }
+    }
+  }
+
+  @include breakpoint($large) {
+    display: flex;
+    align-items: flex-start;
+    gap: 2rem;
+    margin-top: 2.75rem;
+
+    &::before,
+    &::after {
+      display: none;
+    }
+
+    .sidebar {
+      float: none;
+      flex: 0 0 190px;
+      width: 190px;
+      margin-right: 0;
+      padding-right: 0;
+    }
+
+    .page {
+      float: none;
+      flex: 1 1 0;
+      min-width: 0;
+      width: auto;
+      margin: 0;
+      padding: 0;
+    }
+
+    .page__inner-wrap {
+      max-width: 780px;
+    }
+  }
+}
