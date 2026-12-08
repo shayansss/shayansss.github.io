@@ -10,7 +10,7 @@ locale                   : "en-US"
 title                    : "Seyed Shayan Sajjadinia"
 title_separator          : "-"
 name                     : &name "Seyed Shayan Sajjadinia"
-description              : &description "Senior Data Scientist | Scientific Machine Learning | Industrial Data Science and Engineering"
+description              : &description "Industrial data science, scientific machine learning and computational engineering."
 url                      : https://shayansss.github.io # the base hostname & protocol for your site e.g. "https://mmistakes.github.io"
 baseurl                  : "" # the subpath of your site, e.g. "/blog"
 repository               : "shayansss/shayansss.github.io"
@@ -82,7 +82,7 @@ analytics:
 author:
   name             : "Seyed Shayan Sajjadinia"
   avatar           : "main.jpg"
-  bio              : "Senior Data Scientist | PhD in Computer Science | Scientific Machine Learning"
+  bio              : "Senior Data Scientist, PhD in Computer Science."
   location         : 
   employer         : 
   pubmed           : 
