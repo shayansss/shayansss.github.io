@@ -26,12 +26,7 @@ The industrial code and datasets are proprietary.
 
 ## Academic research
 
-My MSc and PhD research focused on computational biomechanics and scientific machine learning. In my master's research, I developed multiphasic finite element models of articular cartilage to investigate osteoarthritis. During my PhD, I extended this work to numerical pre-stressing, multi-fidelity surrogate modeling, graph neural networks and physics-constrained data augmentation.
-
-**Theses**
-
-- PhD: [Hybrid Machine Learning and Numerical Analysis of Cartilage Biomechanics](https://www.researchgate.net/publication/382241558_Hybrid_Machine_Learning_and_Numerical_Analysis_of_Cartilage_Biomechanics) ([LaTeX source](https://github.com/shayansss/PhD)).
-- MSc: Computational and Biomechanical Investigation into the Degeneration of the Main Articular Cartilage Constituents in Osteoarthritis (Persian; [related paper in English](/files/2019_09_preprint.pdf)).
+My MSc and PhD research focused on computational biomechanics and scientific machine learning. In my master's research ([related paper in English](/files/2019_09_preprint.pdf)), I developed multiphasic finite element models of articular cartilage to investigate osteoarthritis. During my [PhD](https://www.researchgate.net/publication/382241558_Hybrid_Machine_Learning_and_Numerical_Analysis_of_Cartilage_Biomechanics) ([LaTeX source](https://github.com/shayansss/PhD)), I extended this work to numerical pre-stressing, multi-fidelity surrogate modeling, graph neural networks and physics-constrained data augmentation.
 
 **Research software**
 
