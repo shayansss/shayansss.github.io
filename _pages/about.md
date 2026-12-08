@@ -6,10 +6,7 @@ excerpt: "Industrial data science, scientific machine learning and computational
 portfolio: true
 ---
 
-{% assign portfolio_banner = site.static_files | where: "path", "/images/portfolio-banner.webp" | first %}
-{% if portfolio_banner %}
-<img src="{{ '/images/portfolio-banner.webp' | relative_url }}" alt="Bridge monitoring, vibration signal processing, machine learning, finite element modeling and cartilage biomechanics" width="2048" height="682" style="display: block; width: 100%; height: auto; margin: 0 0 1.25rem;" fetchpriority="high" decoding="async">
-{% endif %}
+<img src="{{ '/fig.png' | relative_url }}" alt="Bridge monitoring, vibration signal processing, machine learning, finite element modeling and cartilage biomechanics" style="display: block; width: 100%; height: auto; margin: 0 0 1.25rem;" fetchpriority="high" decoding="async">
 
 I am a Senior Data Scientist with a PhD in Computer Science and a background in engineering and applied mathematics. I work on machine learning, time-series analysis and numerical modeling, developing data-driven and physics-informed methods for industrial monitoring, predictive maintenance and scientific simulation. The projects below are my main industrial and academic contributions, excluding smaller projects such as internships.
 
