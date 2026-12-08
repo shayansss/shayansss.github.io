@@ -26,7 +26,9 @@ The industrial code and datasets are proprietary.
 
 ## Academic research
 
-My MSc and PhD research focused on computational biomechanics and scientific machine learning. In my master's research ([related paper in English](/files/2019_09_preprint.pdf)), I developed multiphasic finite element models of articular cartilage to investigate osteoarthritis. During my [PhD](https://www.researchgate.net/publication/382241558_Hybrid_Machine_Learning_and_Numerical_Analysis_of_Cartilage_Biomechanics) ([LaTeX source](https://github.com/shayansss/PhD)), I extended this work to numerical pre-stressing, multi-fidelity surrogate modeling, graph neural networks and physics-constrained data augmentation.
+My MSc and PhD research focused on computational biomechanics and scientific machine learning. In my master's research, I developed multiphasic finite element models of articular cartilage to investigate osteoarthritis. During my PhD, I extended this work to numerical pre-stressing, multi-fidelity surrogate modeling, graph neural networks and physics-constrained data augmentation.
+
+For further details, see my [PhD dissertation](https://www.researchgate.net/publication/382241558_Hybrid_Machine_Learning_and_Numerical_Analysis_of_Cartilage_Biomechanics) or the [full list of publications](/publications.pdf).
 
 **Research software**
 
@@ -37,8 +39,6 @@ My MSc and PhD research focused on computational biomechanics and scientific mac
 - [**BioUMAT**](https://github.com/shayansss/bioumat): Abaqus Fortran subroutines for multiphasic cartilage modeling. [Paper, 2019](https://doi.org/10.1177/0954411919854011).
 
 These repositories are archived versions of the research code.
-
-[Full list of publications (PDF)](/publications.pdf)
 
 ## Teaching and reviewing
 
