@@ -26,7 +26,22 @@ The industrial code and datasets are proprietary.
 
 ## Academic research
 
-My [MSc](https://doi.org/10.13140/RG.2.2.32634.44488/1) and [PhD](https://www.researchgate.net/publication/382241558_Hybrid_Machine_Learning_and_Numerical_Analysis_of_Cartilage_Biomechanics) research focused on computational biomechanics and scientific machine learning. In my master's research, I developed multiphasic finite element models of articular cartilage to investigate osteoarthritis. During my PhD, I extended this work to numerical pre-stressing, multi-fidelity surrogate modeling, graph neural networks and physics-constrained data augmentation.
+My MSc and PhD research focused on computational biomechanics and scientific machine learning. In my master's research, I developed multiphasic finite element models of articular cartilage to investigate osteoarthritis. During my PhD, I extended this work to numerical pre-stressing, multi-fidelity surrogate modeling, graph neural networks and physics-constrained data augmentation.
+
+**Theses**
+
+- PhD: [Hybrid Machine Learning and Numerical Analysis of Cartilage Biomechanics](https://www.researchgate.net/publication/382241558_Hybrid_Machine_Learning_and_Numerical_Analysis_of_Cartilage_Biomechanics) ([LaTeX source](https://github.com/shayansss/PhD)).
+- MSc: Computational and Biomechanical Investigation into the Degeneration of the Main Articular Cartilage Constituents in Osteoarthritis (Persian; [related paper in English](/files/2019_09_preprint.pdf)).
+
+**Research software**
+
+- [**EHML**](https://github.com/shayansss/ehml): Extended hybrid machine learning for multi-fidelity and multiscale graph learning. [Paper, 2024](https://doi.org/10.1109/ACCESS.2024.3416872).
+- [**PSA**](https://github.com/shayansss/psa): Numerical optimization for large-scale pre-stressing of cartilage models. [Paper, 2024](https://doi.org/10.1007/978-3-031-55315-8_12).
+- [**HML**](https://github.com/shayansss/hml): Multi-fidelity surrogate modeling of finite element simulations. [Paper, 2022](https://doi.org/10.1016/j.compbiomed.2022.105699).
+- [**PMSE**](https://github.com/shayansss/pmse): Pointwise mean squared error for visualizing surrogate model errors. [Paper, 2021](https://doi.org/10.3233/faia210386).
+- [**BioUMAT**](https://github.com/shayansss/bioumat): Abaqus Fortran subroutines for multiphasic cartilage modeling. [Paper, 2019](https://doi.org/10.1177/0954411919854011).
+
+These repositories are archived versions of the research code.
 
 [Full list of publications (PDF)](/publications.pdf)
 
