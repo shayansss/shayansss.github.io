@@ -6,6 +6,8 @@ excerpt: "Industrial data science, scientific machine learning and computational
 portfolio: true
 ---
 
+<img src="{{ '/fig.png' | relative_url }}" alt="Bridge monitoring, vibration signal processing, machine learning, finite element modeling and cartilage biomechanics" style="display: block; width: 100%; height: auto; margin: 0 0 1.25rem;" fetchpriority="high" decoding="async">
+
 I am a Senior Data Scientist with a PhD in Computer Science and a background in engineering and applied mathematics. I work on machine learning, time-series analysis and numerical modeling, developing data-driven and physics-informed methods for industrial monitoring, predictive maintenance and scientific simulation. The projects below are my main industrial and academic contributions, excluding smaller projects such as internships.
 
 [Publications (PDF)](/publications.pdf) · [Research code](https://github.com/shayansss)
