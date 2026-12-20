@@ -56,6 +56,17 @@ The [LaTeX source of my PhD dissertation](https://github.com/shayansss/PhD) is a
 
 ## Teaching and reviewing
 
-I have taught mathematics as a university teaching assistant, mentored junior developers and researchers, and reviewed manuscripts for journals including *Scientific Reports*, *IEEE Geoscience and Remote Sensing Letters*, *Computers in Biology and Medicine*, *Frontiers in Artificial Intelligence* and *Frontiers in Bioengineering and Biotechnology*.
+I have taught mathematics as a university teaching assistant and mentored junior developers and researchers.
+
+I have served as a peer reviewer for the following scientific journals:
+
+- Scientific Reports (Nature Portfolio)
+- IEEE Access
+- IEEE Geoscience and Remote Sensing Letters
+- Computers in Biology and Medicine
+- PLOS ONE
+- Frontiers in Artificial Intelligence
+- Frontiers in Bioengineering and Biotechnology
+- Proceedings of the Institution of Mechanical Engineers, Part H: Journal of Engineering in Medicine
 
 I also share [scientific Python notes and examples](https://github.com/shayansss/python) (in progress).
